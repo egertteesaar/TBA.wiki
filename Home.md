@@ -11,3 +11,5 @@
 [Tulemus](https://i.imgur.com/WZfhTeR.png)
 
 [Konto vaade](https://i.imgur.com/dZBelhj.png)
+
+[Konto vaade 2](https://i.imgur.com/cDmScde.png)
