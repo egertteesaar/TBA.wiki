@@ -29,9 +29,10 @@ Etapp 1 (04.03)
 *	Koodi repositoorium
 *	Prototüüp
 *	Andmebaasi ülesseadmine
-*	Rakenduse ülesseadmine testkeskkonda
+
 
 Etapp 2 (18.03)
+*	Rakenduse ülesseadmine testkeskkonda
 *	Andmete salvestamine andmebaasi
 *	Andmebaasiandmete esitamine
 *	Agregeeritud andmete esitamine
@@ -43,29 +44,30 @@ Etapp 3 (01.04)
 *	Leheosade hilisem laadimine
 *	AJAX
 *	Automaatteavitus
-*	Meldimine (ing. k log in)
+*	Meldimine 
 *	Autentimine : Facebook v Google
 
 Etapp 4 (15.04)
 
 *	Faililaadimisvorm
-*	Autoriseerimine (Google / Facebook)
+*	Autoriseerimine
 *	Andmetesurumine
 *	Võrguühenduseta kasutatav funktsionaalsus
 *	Mitmekeelne kasutajaliides
 *	Veebilehel sisu esitamine kaardil
-*	mitmekeelne kasutajaliides
+*	Mitmekeelne kasutajaliides
 	
 Etapp 5 (29.04)
-*	Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
+
 *	Otsingumootoritele optimeerimine
 *	Authentimine ID kaart või Smart ID
+*	Külastajate statistika kogumine
 
 Etapp 6 (13.05)
 *	Automaattestid
 *	Jõudlustestid
 *	Päringute arvu ja mahu piiramine
-*	Külastajate statistika kogumine
+
 
 Etapp 7 (27.05)
 *	Kõik, mis puudu
