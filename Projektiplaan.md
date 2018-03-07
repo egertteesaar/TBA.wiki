@@ -18,11 +18,11 @@ Plaanime kõik võrdselt panustada projekti töösse.
 Projektijuht hetkel puudub, proovime teha kõike võrdselt (for science, et ikka kõik õpiks) 
 Peamiseks suhtlusvahendiks on Facebook, mida kasutame kõige rohkem. 
 
-Ajakasutusest
+###Ajakasutusest
 Egert võib kohe öelda, et tal semestri lõpus kindlasti vähem aega, sest lõputöö.  Teised töötavad nii öösel kui päeval ja nii kuni semestri lõpuni. 
 Tööülesannete jaotus hakkab toimuma läbi Githubi IssueTracker-i.
  
-Projekti ajakava
+###Projekti ajakava
 
 Etapp 1 (04.03)
 *	Projektiplaan
