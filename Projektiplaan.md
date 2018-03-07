@@ -1,11 +1,11 @@
-Projekt aines Veebirakenduste loomine (MTAT.03.230)
+# Projekt aines Veebirakenduste loomine (MTAT.03.230)
 
-Meeskonda kuuluvad
+### Meeskonda kuuluvad
 * 	Egert Georg Teesaar	
 *	Johannes Erik Laamann
 *	Marko Kullam
 
-Projekti raames kasutame järgnevaid tehnoloogiaid ja keeli:
+### Projekti raames kasutame järgnevaid tehnoloogiaid ja keeli:
 Front-end:
 *	Angular, HTML, CSS
 
@@ -13,7 +13,7 @@ Back-end
 *	Spring Framework
 *	PostgreSQL andmebaasina
 
-Rollid tiimis
+### Rollid tiimis
 Plaanime kõik võrdselt panustada projekti töösse.
 Projektijuht hetkel puudub, proovime teha kõike võrdselt (for science, et ikka kõik õpiks) 
 Peamiseks suhtlusvahendiks on Facebook, mida kasutame kõige rohkem. 
