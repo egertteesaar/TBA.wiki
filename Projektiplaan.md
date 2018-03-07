@@ -1,9 +1,9 @@
 Projekt aines Veebirakenduste loomine (MTAT.03.230)
 
 Meeskonda kuuluvad
-•	Egert Georg Teesaar	
-•	Johannes Erik Laamann
-•	Marko Kullam
+* 	Egert Georg Teesaar	
+*	Johannes Erik Laamann
+*	Marko Kullam
 
 Projekti raames kasutame järgnevaid tehnoloogiaid ja keeli:
 Front-end:
