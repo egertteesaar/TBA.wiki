@@ -13,3 +13,5 @@
 [Konto vaade](https://i.imgur.com/dZBelhj.png)
 
 [Konto vaade 2](https://i.imgur.com/cDmScde.png)
+
+[Alternatiivne tulemus ilmateate APIga](https://i.imgur.com/BDanOkD.png)
