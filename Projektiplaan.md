@@ -7,7 +7,7 @@
 
 ### Projekti raames kasutame järgnevaid tehnoloogiaid ja keeli:
 Front-end:
-*	Angular, HTML, CSS
+*	Vue.js, HTML, CSS
 
 Back-end
 *	Spring Framework
