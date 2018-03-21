@@ -1,0 +1,9 @@
+## Etapp 1
+
+* Projektiplaan
+* Koodi repositoorium
+* Prototüüp
+
+## Etapp 2
+
+* AJAX kasutamine (demonstreeritud failis resources/static/js/app/js/app.js)
