@@ -55,7 +55,7 @@ Etapp 4 (15.04)
 *	Võrguühenduseta kasutatav funktsionaalsus
 *	Mitmekeelne kasutajaliides
 *	Veebilehel sisu esitamine kaardil
-*	Mitmekeelne kasutajaliides
+
 	
 Etapp 5 (29.04)
 
