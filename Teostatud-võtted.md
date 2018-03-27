@@ -8,7 +8,6 @@
 
 * AJAX kasutamine (demonstreeritud failis resources/static/js/app/js/app.js)
 * Rakenduse ülesseadmine testkeskkonda
-* Andmebaasi andmete esitamine
 
 ## Etapp 3
 
