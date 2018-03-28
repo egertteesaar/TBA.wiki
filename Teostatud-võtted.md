@@ -6,7 +6,7 @@
 
 ## Etapp 2
 
-* AJAX kasutamine (demonstreeritud failis resources/static/js/app/js/app.js)
+* AJAX kasutamine (demonstreeritud failis resources/static/js/app.js)
 * Rakenduse ülesseadmine testkeskkonda
 
 ## Etapp 3
