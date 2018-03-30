@@ -15,3 +15,5 @@
 * Andmete salvestamine andmebaasi
 * Leheosade hilisem laadimine
 * Javascriptiga lehel muudatuste tegemine
+* Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
+
