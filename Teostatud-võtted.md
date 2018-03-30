@@ -14,3 +14,4 @@
 * Facebookiga autentimine
 * Andmete salvestamine andmebaasi
 * Leheosade hilisem laadimine
+* Javascriptiga lehe muutmine
