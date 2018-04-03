@@ -17,4 +17,6 @@
 * Javascriptiga lehel muudatuste tegemine
 * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
 * Andmebaasi andmete esitamine (JOIN lause), demonstreeritud failis repository/StockRepository.java
+* Sisu esitamine kaardil
+* Automaatteavitus
 
