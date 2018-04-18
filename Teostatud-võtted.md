@@ -20,3 +20,7 @@
 * Sisu esitamine kaardil
 * Automaatteavitus
 
+## Etapp 4
+
+* Otsingumootoritele optimeerimine
+* Külastajate statistika kogumine
