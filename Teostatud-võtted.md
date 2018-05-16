@@ -24,3 +24,11 @@
 
 * Otsingumootoritele optimeerimine
 * Külastajate statistika kogumine
+
+## Etapp 5
+
+Uued võtted puuduvad.
+
+## Etapp 6
+
+Uued võtted puuduvad.
