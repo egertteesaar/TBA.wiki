@@ -32,3 +32,7 @@ Uued võtted puuduvad.
 ## Etapp 6
 
 Uued võtted puuduvad.
+
+## Etapp 7
+
+Uued võtted puuduvad.
